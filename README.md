@@ -10,4 +10,4 @@ Building practical software, AI systems, and automation tools from Bengaluru, In
 
 #### 📡 Connect
 - **Instagram:** [@tharun_hl](https://instagram.com/tharun_hl)
-- **LinkedIn:** [linkedin.com/in/tharun-hl]
+- **LinkedIn:** [@Tharun HL](https://www.linkedin.com/in/tharun-hl)
